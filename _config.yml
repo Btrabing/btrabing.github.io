@@ -136,10 +136,10 @@ related_blog_posts:
 # Follow instructions on https://giscus.app/ to setup for your repo to fill out
 # the information below.
 giscus:
-  repo: btrabing/TrabingWx      # <your-github-user-name>/<your-github-repo-name>
-  repo_id: MDEwOlJlcG9zaXRvcnk2MDAyNDM2NQ==
-  category: Comments             # name of the category under which discussions will be created
-  category_id: DIC_kwDOA5PmLc4CTBt6
+  repo: Btrabing/btrabing.github.io      # <your-github-user-name>/<your-github-repo-name>
+  repo_id: R_kgDOKbB47Q
+  category: Announcements             # name of the category under which discussions will be created
+  category_id: DIC_kwDOKbB47c4CZz0V
   mapping: title                 # identify discussions by post title
   strict: 1                      # use strict identification mode
   reactions_enabled: 1           # enable (1) or disable (0) emoji reactions
